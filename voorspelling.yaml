@@ -1,0 +1,6 @@
+path: datasets
+
+predict: images/val/
+
+nc: 1
+names: ['tumor']

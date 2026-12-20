@@ -28,7 +28,7 @@ from tensorflow.keras import layers
 # ------------------------------------------------------------------
 SEED = 42
 BATCH_SIZE = 128
-EPOCHS = 20
+EPOCHS = 15
 VALIDATIE_FRACTIE = 0.1
 OUTPUT_DIR = "output/les_1_joris"
 
